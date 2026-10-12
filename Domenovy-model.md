@@ -1,4 +1,4 @@
-Doménový model aplikace **HobbyHub** (v0.1), vygenerovaný z exportu `hobbyhub.xmi` z Modelia.
+Doménový model aplikace **HobbyHub**, vygenerovaný z exportu `hobbyhub.xmi` z Modelia.
 
 28 tříd · 187 atributů a konců vazeb · 29 operací · 60 omezení · 18 výčtů
 
@@ -10,6 +10,8 @@ Doménový model aplikace **HobbyHub** (v0.1), vygenerovaný z exportu `hobbyhub
 | [Uživatel](Model-Uzivatele#diagram) | Activity, Level, Location, NotificationType, PackagePurchase, Promotion, PromotionPackage, User, UserInterest |
 | [Skupiny](Model-Skupiny#diagram) | Activity, Event, Group, GroupMembership, MembershipRequest, Request, User |
 | [Moderace](Model-Moderace#diagram) | Administrator, AuditLogEntry, DataRequest, Event, Report, ReportReason, User |
+
+Kdo smí v aplikaci co udělat, popisuje [Matice oprávnění](Matice-opravneni).
 
 ## Balíčky
 
