@@ -98,5 +98,3 @@ Role: **Host** · **Uživ.** = přihlášený uživatel, který není členem ·
 1. Co přesně smí spoluorganizátor: upravovat akci, schvalovat žádosti, hodnotit účastníky?
 2. Smí běžný člen skupiny vytvořit akci jen pro skupinu, nebo jen správce a vlastník?
 3. Co vidí nepřihlášený návštěvník: celý detail veřejné akce, nebo jen náhled?
-4. Smí správce skupiny odebrat jiného správce?
-5. Co se stane s akcí, když se organizátor chce odhlásit: musí ji předat, nebo ji může nechat spoluorganizátorovi?
